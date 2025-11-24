@@ -23,7 +23,7 @@ CHE1147_Project/
 │   └── EDA_Report.html
 │
 ├── saved_models/
-│   └── ... (all trained models)
+│   └── ... (all trained models except for FFV Randomforest model too large for git)
 │
 ├── src/
 │   └── CHE1147_Project_Final.ipynb
