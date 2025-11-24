@@ -1,0 +1,20 @@
+name: che1147_group9
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - matplotlib
+  - seaborn
+  - rdkit
+  - numpy
+  - scikit-learn
+  - pandas
+  - notebook
+  - ipywidgets
+  - pip
+  - pip:
+      - xgboost
+      - ydata-profiling
+      - joblib
+prefix: C:\Users\oz99a\anaconda3\envs\che1147_group9
